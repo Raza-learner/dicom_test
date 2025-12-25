@@ -1,0 +1,46 @@
+2025-12-24 12:34:19,456 - INFO - Config loaded from config.ini
+2025-12-24 12:34:19,705 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 12:42:43,825 - INFO - Config loaded from config.ini
+2025-12-24 12:42:44,097 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 12:43:12,027 - INFO - Config loaded from config.ini
+2025-12-24 12:43:12,296 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 12:43:37,231 - INFO - Accepting Association
+2025-12-24 12:43:55,739 - INFO - Association Aborted (A-P-ABORT)
+2025-12-24 12:53:48,406 - INFO - Config loaded from config.ini
+2025-12-24 12:53:48,675 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 12:53:56,506 - INFO - Accepting Association
+2025-12-24 12:54:56,506 - ERROR - Network timeout reached
+2025-12-24 12:54:56,507 - INFO - Aborting Association
+2025-12-24 12:56:33,688 - INFO - Accepting Association
+2025-12-24 12:56:33,752 - INFO - Received Store Request
+2025-12-24 12:56:33,758 - WARNING - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2025-12-24 12:56:33,776 - INFO - Saved DICOM: ./received/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.dcm
+2025-12-24 12:56:33,851 - INFO - Thumbnail: ./thumbnails/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.jpg
+2025-12-24 12:56:33,857 - INFO - Association Released
+2025-12-24 13:04:35,617 - INFO - Config loaded from config.ini
+2025-12-24 13:04:36,017 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 13:04:57,577 - INFO - Accepting Association
+2025-12-24 13:04:57,622 - INFO - Received Store Request
+2025-12-24 13:04:57,631 - WARNING - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2025-12-24 13:04:57,650 - INFO - Saved DICOM: ./received/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.dcm
+2025-12-24 13:04:57,675 - INFO - Thumbnail: ./thumbnails/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.jpg
+2025-12-24 13:04:57,684 - INFO - Association Released
+2025-12-24 17:38:01,125 - INFO - Config loaded from config.ini
+2025-12-24 17:38:01,515 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-24 17:38:17,051 - INFO - Accepting Association
+2025-12-24 17:38:17,110 - INFO - Received Store Request
+2025-12-24 17:38:17,119 - WARNING - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2025-12-24 17:38:17,140 - INFO - Saved DICOM: ./received/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.dcm
+2025-12-24 17:38:17,169 - INFO - Thumbnail: ./thumbnails/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.jpg
+2025-12-24 17:38:17,177 - INFO - Association Released
+2025-12-25 11:38:16,296 - INFO - Settings updated: AE=STORESCP, Port=11112
+2025-12-25 11:38:18,841 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
+2025-12-25 11:39:02,638 - INFO - Accepting Association
+2025-12-25 11:39:02,670 - INFO - Received Store Request
+2025-12-25 11:39:02,677 - WARNING - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2025-12-25 11:39:02,696 - INFO - Saved DICOM: ./received/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.dcm
+2025-12-25 11:39:02,720 - INFO - Thumbnail: ./thumbnails/1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.jpg
+2025-12-25 11:39:02,726 - INFO - Association Released
+2025-12-25 11:43:04,902 - INFO - Settings updated: AE=STORESCP, Port=11113
+2025-12-25 11:43:09,735 - INFO - Settings updated: AE=STORESCP, Port=11112
+2025-12-25 11:43:17,474 - INFO - Listener started → Port: 11112 | AE Title: STORESCP
