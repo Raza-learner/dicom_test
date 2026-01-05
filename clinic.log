@@ -1,0 +1,17 @@
+2026-01-05 10:55:51,405 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2026-01-05 10:55:51,405 - [33mPress CTRL+C to quit[0m
+2026-01-05 10:55:54,681 - 192.168.1.6 - - [05/Jan/2026 10:55:54] "GET / HTTP/1.1" 200 -
+2026-01-05 10:55:54,846 - 192.168.1.6 - - [05/Jan/2026 10:55:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-05 10:56:58,073 - MWL sent for Priya Sharma (PT001)
+2026-01-05 10:56:58,074 - 192.168.1.6 - - [05/Jan/2026 10:56:58] "POST /send_mwl HTTP/1.1" 200 -
+2026-01-05 10:56:58,146 - 192.168.1.6 - - [05/Jan/2026 10:56:58] "GET / HTTP/1.1" 200 -
+2026-01-05 12:24:18,330 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.6:5000
+2026-01-05 12:24:18,330 - [33mPress CTRL+C to quit[0m
+2026-01-05 12:24:18,721 - 192.168.1.6 - - [05/Jan/2026 12:24:18] "GET / HTTP/1.1" 200 -
+2026-01-05 12:24:18,772 - 192.168.1.6 - - [05/Jan/2026 12:24:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

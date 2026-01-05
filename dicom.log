@@ -1,0 +1,53 @@
+2026-01-02 12:00:37,949 - Accepting Association
+2026-01-02 12:00:38,013 - Received Store Request
+2026-01-02 12:00:38,022 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:00:38,147 - Association Released
+2026-01-02 12:05:13,244 - Accepting Association
+2026-01-02 12:05:13,306 - Received Store Request
+2026-01-02 12:05:13,311 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:05:13,365 - Association Released
+2026-01-02 12:08:59,680 - Accepting Association
+2026-01-02 12:08:59,726 - Received Store Request
+2026-01-02 12:08:59,731 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:08:59,785 - ULTRASOUND MACHINE DETECTED & IMAGES RECEIVED!
+======================================================================
+Listener: 192.168.1.3:11112 (AE: STORESCP)
+======================================================================
+Calling AE Title (Machine): TESTSEND
+Machine IP:Port: 127.0.0.1:40353
+Manufacturer: Kretztechnik
+Model Name: V730
+Serial Number: B02316
+Modality: US
+Patient Name: Anonymized-BA.
+Patient ID: 20170828202510
+Study Date: 20170823
+Body Part: Unknown
+Saved: 1.2.276.0.26.1.1.1.2.2017.272.1073.7895024.5.dcm | Thumbnail: Yes
+======================================================================
+
+
+2026-01-02 12:08:59,791 - Association Released
+2026-01-02 12:29:37,682 - Accepting Association
+2026-01-02 12:30:00,412 - Association Aborted (A-P-ABORT)
+2026-01-02 12:33:50,960 - Accepting Association
+2026-01-02 12:34:29,349 - Association Aborted (A-P-ABORT)
+2026-01-02 12:36:05,334 - Accepting Association
+2026-01-02 12:36:18,870 - Association Aborted (A-P-ABORT)
+2026-01-02 12:36:20,030 - Accepting Association
+2026-01-02 12:39:12,379 - Accepting Association
+2026-01-02 12:39:12,409 - Received Store Request
+2026-01-02 12:39:12,412 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:39:12,441 - Association Released
+2026-01-02 12:41:55,125 - Accepting Association
+2026-01-02 12:41:55,150 - Received Store Request
+2026-01-02 12:41:55,152 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:41:55,183 - Association Released
+2026-01-02 12:45:44,708 - Accepting Association
+2026-01-02 12:45:44,731 - Received Store Request
+2026-01-02 12:45:44,736 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:45:44,781 - Association Released
+2026-01-02 12:57:01,433 - Accepting Association
+2026-01-02 12:57:01,453 - Received Store Request
+2026-01-02 12:57:01,456 - 'write_like_original' is deprecated and will be removed in v4.0, please use 'enforce_file_format' instead
+2026-01-02 12:57:01,490 - Association Released
